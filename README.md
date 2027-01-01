@@ -1,3 +1,13 @@
+# metric-learning-for-embedding
+
+> **项目定位**：度量学习与对比学习的损失函数整理仓。价值在下面的三层分类 taxonomy 与选型指南，以及 `metric_learning/`、`contrastive_learning/`、`classification_margin/` 三个目录的自有整理实现（约 51 个文件）。
+>
+> **来源与边界（重要）**：`pytorch_metric_learning/` 目录是上游开源项目 [pytorch-metric-learning](https://github.com/KevinMusgrave/pytorch-metric-learning) 的整包 vendored 副本（313 个文件），**不是本仓作者的原创代码**，保留仅作对照参考，其许可证与归属以上游为准。部分 loss 实现参考了 sentence-transformers 的同类实现并做了整理与审查修复。
+>
+> **姊妹仓**：排序视角见 [learning_to_rank](https://github.com/ningshixian/learning_to_rank)；本仓管 embedding 表征，姊妹仓管候选排序。
+
+---
+
 # 损失函数整理总览
 
 ```text
