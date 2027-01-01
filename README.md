@@ -1,3 +1,7 @@
+> **已归档（2027-01）**：本仓已与姊妹仓合并升级为 [embedding-rerank-lab](https://github.com/ningshixian/embedding-rerank-lab)（中文 FAQ/检索最小可复现基准与选型笔记），后续更新都在新仓。本仓历史含上游 vendored 整包/拷贝实现，新仓已全部移除、不迁移副本，归属见新仓 ATTRIBUTION.md。本仓只读留档。
+>
+> ---
+
 # metric-learning-for-embedding
 
 > **项目定位**：度量学习与对比学习的损失函数整理仓。价值在下面的三层分类 taxonomy 与选型指南，以及 `metric_learning/`、`contrastive_learning/`、`classification_margin/` 三个目录的自有整理实现（约 51 个文件）。
